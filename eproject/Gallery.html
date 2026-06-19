@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Gallery | Universal Stationary</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="Gallery.css">
+</head>
+<body>
+
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="brand-link" href="Home.html">
+      <div class="brand-icon">
+        <svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="42" height="42" rx="11" fill="var(--accent)"/>
+          <rect x="17.5" y="5" width="7" height="22" rx="3.5" fill="#000" opacity="0.88"/>
+          <polygon points="17.5,27 24.5,27 21,35" fill="#000" opacity="0.75"/>
+          <polygon points="19.5,27 22.5,27 21,31" fill="var(--accent)"/>
+          <rect x="17.5" y="5" width="7" height="5.5" rx="3.5" fill="#ff5c5c"/>
+          <rect x="17.5" y="9.5" width="7" height="2.5" fill="#000" opacity="0.3"/>
+          <line x1="19.5" y1="8" x2="19.5" y2="24" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round"/>
+          <g opacity="0.5"><line x1="33" y1="8" x2="33" y2="13" stroke="#000" stroke-width="1.3" stroke-linecap="round"/><line x1="30.5" y1="10.5" x2="35.5" y2="10.5" stroke="#000" stroke-width="1.3" stroke-linecap="round"/></g>
+          <text x="5" y="38" font-family="Georgia,serif" font-size="8.5" font-weight="900" fill="#000" opacity="0.45">US</text>
+        </svg>
+      </div>
+      <div class="brand-words">
+        <span class="brand-main">Universal</span>
+        <span class="brand-sub">Stationary</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="Store.html">Store</a></li>
+      <li><a href="Gallery.html" class="active">Gallery</a></li>
+      <li><a href="About.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-controls">
+      <div class="theme-toggle-wrap">
+        <span class="theme-icon"></span>
+        <label class="toggle-switch" title="Switch theme">
+          <input type="checkbox" id="themeCheck" onchange="applyTheme(this.checked)"/>
+          <span class="toggle-track"></span><span class="toggle-knob"></span>
+        </label>
+        <span class="theme-icon"></span>
+      </div>
+      <a href="Store.html" class="nav-cta d-none d-sm-inline-block">Shop Now</a>
+      <button class="menu-trigger" id="menuTrigger" onclick="toggleDrawer()" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+
+<div class="drawer-overlay" id="drawerOverlay" onclick="toggleDrawer()"></div>
+<div class="drawer" id="siteDrawer">
+  <div class="drawer-head">
+    <span class="drawer-logo">Universal Stationary</span>
+    <button class="drawer-close" onclick="toggleDrawer()">✕</button>
+  </div>
+  <div class="drawer-nav">
+    <a class="drawer-nav-item" href="Home.html" onclick="toggleDrawer()"><span class="d-icon"></span>Home</a>
+    <a class="drawer-nav-item" href="Store.html" onclick="toggleDrawer()"><span class="d-icon"></span>Store</a>
+    <a class="drawer-nav-item" href="Gallery.html" onclick="toggleDrawer()"><span class="d-icon"></span>Gallery</a>
+    <a class="drawer-nav-item" href="About.html" onclick="toggleDrawer()"><span class="d-icon"></span>About Us</a>
+    <a class="drawer-nav-item" href="contact.html" onclick="toggleDrawer()"><span class="d-icon"></span>Contact Us</a>
+  </div>
+  <div class="drawer-footer">
+    <a href="Store.html" class="drawer-cta">Shop Now →</a>
+    <div class="drawer-social">
+      <a class="dsoc" href="#">fb</a><a class="dsoc" href="#">ig</a><a class="dsoc" href="#">wa</a><a class="dsoc" href="#">yt</a>
+    </div>
+  </div>
+</div>
+
+
+<section class="gallery-hero">
+  <div class="gallery-hero-grid"></div>
+  <div class="hero-glow blob-a"></div>
+  <div class="hero-glow blob-b"></div>
+  <div class="gallery-hero-inner">
+    <div class="hero-eyebrow"><span class="hero-dot"></span> Product Gallery</div>
+    <h1 class="gallery-title">Browse <strong>Our </strong>Full<br><strong>Collection</strong></h1>
+    <p class="gallery-subtitle">Every product, up close. Filter by category or brand, click any item to see specs and details — all 41 products in one visual showcase.</p>
+  </div>
+
+  <div class="col-lg-6 fade-up" style="transition-delay:0.18s;">
+        <div class="hero-visual">
+          <div class="hero-card-3d">
+            <div class="h-grid">
+              <div class="h-item"><span class="h-emoji"></span><span class="h-label">Notebooks</span></div>
+              <div class="h-item"><span class="h-emoji"></span><span class="h-label">Pencils</span></div>
+              <div class="h-item"><span class="h-emoji"></span><span class="h-label">Pens</span></div>
+              <div class="h-item"><span class="h-emoji"></span><span class="h-label">Geometry</span></div>
+            </div>
+            <div class="h-stats">
+              <div class="h-stat"><span class="h-num">10,000+</span><span class="h-slabel">Products</span></div>
+              <div class="h-stat"><span class="h-num">20k+</span><span class="h-slabel">Customers</span></div>
+              <div class="h-stat"><span class="h-num">99%</span><span class="h-slabel">Happy</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+</section>
+
+<div class="brand-bar" id="brandBar">
+  <div class="brand-bar-inner">
+    <button class="brand-btn active" data-brand="all">All Brands</button>
+    <button class="brand-btn" data-brand="Staples"><span class="brand-dot" style="background:#e63946"></span>Staples</button>
+    <button class="brand-btn" data-brand="Faber-Castell"><span class="brand-dot" style="background:#2a9d8f"></span>Faber-Castell</button>
+    <button class="brand-btn" data-brand="Pilot"><span class="brand-dot" style="background:#457b9d"></span>Pilot</button>
+    <button class="brand-btn" data-brand="Moleskine"><span class="brand-dot" style="background:#8d6e63"></span>Moleskine</button>
+    <button class="brand-btn" data-brand="Artline"><span class="brand-dot" style="background:#6a4c93"></span>Artline</button>
+    <button class="brand-btn" data-brand="Scotch"><span class="brand-dot" style="background:#f4a261"></span>Scotch</button>
+    <button class="brand-btn" data-brand="Pentel"><span class="brand-dot" style="background:#e76f51"></span>Pentel</button>
+    <button class="brand-btn" data-brand="Maped"><span class="brand-dot" style="background:#06d6a0"></span>Maped</button>
+  </div>
+</div>
+
+
+<div class="gtoolbar">
+  <div class="gtoolbar-inner">
+    <div class="filter-pills">
+      <button class="pill active" data-cat="all">All</button>
+      <button class="pill" data-cat="Writing Instruments">Writing</button>
+      <button class="pill" data-cat="Notebooks &amp; Paper">Notebooks</button>
+      <button class="pill" data-cat="Office Supplies">Office</button>
+      <button class="pill" data-cat="Art &amp; Drawing">Art</button>
+      <button class="pill" data-cat="Filing &amp; Organisation">Filing</button>
+      <button class="pill" data-cat="Correction &amp; Adhesive">Adhesive</button>
+    </div>
+  </div>
+</div>
+
+
+<div class="gallery-wrap" id="galleryWrap">
+  <div id="noResults" class="no-results">
+    <h3>Nothing found</h3>
+    <p>Try a different filter or search term.</p>
+  </div>
+</div>
+
+
+<div class="lb-overlay" id="lbOverlay" onclick="lbClickOutside(event)">
+  <div class="lb-box" id="lbBox">
+    <div class="lb-head">
+      <div class="lb-title-group">
+        <span class="lb-brand" id="lbBrand"></span>
+        <span class="lb-name" id="lbName"></span>
+      </div>
+      <button class="lb-close" onclick="closeLightbox()">✕</button>
+    </div>
+    <div class="lb-content">
+      <div class="lb-img-pane">
+        <img id="lbImg" src="" alt="" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22%3E%3Crect width=%22200%22 height=%22200%22 fill=%22%23333%22/%3E%3C/svg%3E'"/>
+      </div>
+      <div class="lb-info-pane">
+        <div class="lb-price-row">
+          <span class="lb-price" id="lbPrice"></span>
+          <span class="lb-old-price" id="lbOldPrice"></span>
+        </div>
+        <p class="lb-summary" id="lbSummary"></p>
+        <div class="lb-specs-heading">Specifications</div>
+        <table class="lb-specs-table" id="lbSpecsTable"></table>
+        <div class="lb-tag-row" id="lbTags"></div>
+      </div>
+    </div>
+    <div class="lb-nav">
+      <button class="lb-nav-btn" id="lbPrev" onclick="lbNavigate(-1)">← Previous</button>
+      <span class="lb-counter" id="lbCounter"></span>
+      <button class="lb-nav-btn" id="lbNext" onclick="lbNavigate(1)">Next →</button>
+    </div>
+  </div>
+</div>
+
+
+<footer class="site-footer">
+  <div class="gallery-wrap">
+    <div class="row gy-4">
+      <div class="col-lg-4">
+        <div class="footer-brand-name">Universal Stationary</div>
+        <p class="footer-about">Pakistan's trusted destination for premium stationery — serving students, artists, and professionals since 2015.</p>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="footer-heading">Shop</div>
+        <ul class="footer-list">
+          <li><a href="#">Notebooks</a></li><li><a href="#">Pens &amp; Pencils</a></li><li><a href="#">Art Supplies</a></li><li><a href="#">Office Items</a></li><li><a href="#">Gift Bundles</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <div class="footer-heading">Help</div>
+        <ul class="footer-list">
+          <li><a href="#">Track Order</a></li><li><a href="#">Returns Policy</a></li><li><a href="#">FAQs</a></li><li><a href="#">Contact Us</a></li><li><a href="#">Bulk Orders</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-list">
+          <li><a href="#"> Saddar, Karachi, Pakistan</a></li><li><a href="#"> +92 3092541913</a></li><li><a href="#"> hello@universalstationary.pk</a></li><li><a href="#"> Mon–Sat, 9am–8pm PKT</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="footer-copy">© 2026 Universal Stationary. All rights reserved.</div>
+      <div class="footer-soc">
+        <a class="fsoc" href="#">fb</a><a class="fsoc" href="#">ig</a><a class="fsoc" href="#">wa</a><a class="fsoc" href="#">yt</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="Gallery.js"></script>
+</body>
+</html>

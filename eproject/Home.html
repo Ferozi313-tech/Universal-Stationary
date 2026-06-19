@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Universal Stationary| Enhance your future </title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="Home.css">
+
+</head>
+<body>
+
+<nav class="site-nav">
+<div class="nav-inner">
+
+<a class="brand-link" href="#">
+<div class="brand-icon">
+<svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="42" height="42" rx="11" fill="var(--accent)"/>
+<!-- pencil shaft -->
+<rect x="17.5" y="5" width="7" height="22" rx="3.5" fill="#000" opacity="0.88"/>
+<!-- pencil tip triangle -->
+<polygon points="17.5,27 24.5,27 21,35" fill="#000" opacity="0.75"/>
+<!-- lead tip -->
+<polygon points="19.5,27 22.5,27 21,31" fill="var(--accent)"/>
+<!-- eraser cap -->
+<rect x="17.5" y="5" width="7" height="5.5" rx="3.5" fill="#ff5c5c"/>
+ <!-- metal band -->
+<rect x="17.5" y="9.5" width="7" height="2.5" fill="#000" opacity="0.3"/>
+<!-- shine line on shaft -->
+<line x1="19.5" y1="8" x2="19.5" y2="24" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round"/>
+<!-- star sparkle top-right -->
+<g opacity="0.5">
+<line x1="33" y1="8" x2="33" y2="13" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="30.5" y1="10.5" x2="35.5" y2="10.5" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+</g>
+<!-- bottom-left 'US' monogram -->
+<text x="5" y="38" font-family="Georgia,serif" font-size="8.5" font-weight="900" fill="#000" opacity="0.45">US</text>
+</svg>
+</div>
+      <div class="brand-words">
+      <span class="brand-main">Universal</span>
+      <span class="brand-sub">Stationary</span>
+      </div>
+    </a>
+
+  
+    <ul class="nav-links">
+    <li><a href="Home.html" class="active">Home</a></li>
+    <li><a href="Store.html">Store</a></li>
+    <li><a href="Gallery.html">Gallery</a></li>
+    <li><a href="About.html">About Us</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+
+    
+    <div class="nav-controls">
+
+    
+      <div class="theme-toggle-wrap">
+      <span class="theme-icon"></span>
+      <label class="toggle-switch" title="Switch theme">
+        <input type="checkbox" id="themeCheck" onchange="applyTheme(this.checked)"/>
+        <span class="toggle-track"></span>
+        <span class="toggle-knob"></span>
+        </label>
+      <span class="theme-icon"></span>
+      </div>
+
+      
+      <a href="Store.html" class="nav-cta d-none d-sm-inline-block">Shop Now</a>
+
+    
+      <button class="menu-trigger" id="menuTrigger" onclick="toggleDrawer()" aria-label="Open menu">
+       <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+
+<div class="drawer-overlay" id="drawerOverlay" onclick="toggleDrawer()"></div>
+
+
+<div class="drawer" id="siteDrawer">
+<div class="drawer-head">
+<span class="drawer-logo">Universal Stationary</span>
+<button class="drawer-close" onclick="toggleDrawer()">✕</button>
+</div>
+
+  <div class="drawer-nav">
+    <a class="drawer-nav-item" href="Home.html" onclick="toggleDrawer()">Home
+    </a>
+    <a class="drawer-nav-item" href="Store.html" onclick="toggleDrawer()">Store
+    </a>
+    <a class="drawer-nav-item" href="Gallery.html" onclick="toggleDrawer()">Gallery
+    </a>
+    <a class="drawer-nav-item" href="About.html" onclick="toggleDrawer()">About Us
+    </a>
+    <a class="drawer-nav-item" href="contact.html" onclick="toggleDrawer()">Contact
+    </a>
+    </a>
+  </div>
+
+  <div class="drawer-footer">
+    <a href="Store.html" class="drawer-cta" onclick="toggleDrawer()">Shop Now →</a>
+    <div class="drawer-social">
+    <a class="dsoc" href="#">fb</a>
+    <a class="dsoc" href="#">ig</a>
+    <a class="dsoc" href="#">wa</a>
+    <a class="dsoc" href="#">yt</a>
+    </div>
+  </div>
+</div>
+
+
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-glow-blob blob1"></div>
+  <div class="hero-glow-blob blob2"></div>
+
+  <div class="wrap w-100">
+    <div class="row align-items-center gy-5">
+
+      <div class="col-lg-6 fade-up">
+        <div class="hero-eyebrow">
+          <span class="hero-dot"></span>
+          Pakistan's favourite stationery store
+        </div>
+        <h1 class="hero-h1">
+          Where <strong> Every</strong><br>
+          Idea <strong> Gets</strong><br>
+          Written.
+        </h1>
+        <p class="hero-para">
+          Premium notebooks, precision pens, vibrant art supplies — everything a student, creative, or professional needs, delivered right to your door.
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="Store.html" class="btn-accent">Explore Our Store →</a>
+          <a href="About.html" class="btn-ghost">About Us</a>
+        </div>
+      </div>
+
+      <div class="col-lg-6 fade-up" style="transition-delay:0.18s;">
+        <div class="hero-visual">
+          <div class="hero-card-3d">
+            <div class="h-grid">
+              <div class="h-item"><span class="h-emoji"></span><span class="h-label">Notebooks</span></div>
+              <div class="h-item"><span class="h-emoji"></span><span class="h-label">Pencils</span></div>
+              <div class="h-item"><span class="h-emoji"></span><span class="h-label">Pens</span></div>
+              <div class="h-item"><span class="h-emoji"></span><span class="h-label">Geometry</span></div>
+            </div>
+            <div class="h-stats">
+              <div class="h-stat"><span class="h-num">10,000+</span><span class="h-slabel">Products</span></div>
+              <div class="h-stat"><span class="h-num">20k+</span><span class="h-slabel">Customers</span></div>
+              <div class="h-stat"><span class="h-num">99%</span><span class="h-slabel">Happy</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+
+<div class="ticker-bar">
+  <div class="ticker-inner">
+    <span>Notebooks</span><span>Pencils</span><span>Pens</span><span>Geometry Sets</span><span>Markers</span><span>Art Supplies</span><span>Office Items</span><span>Folders</span><span>Rulers</span><span>Gift Bundles</span>
+    <span>Notebooks</span><span>Pencils</span><span>Pens</span><span>Geometry Sets</span><span> Markers</span><span>Art Supplies</span><span>Office Items</span><span>Folders</span><span>Rulers</span><span> Gift Bundles</span>
+  </div>
+</div>
+
+
+<section class="sec" id="categories">
+  <div class="wrap">
+    <div class="row mb-5">
+      <div class="col-12 text-center fade-up">
+        <span class="sec-eyebrow">Browse by type</span>
+        <h2 class="sec-title">Everything You Write With</h2>
+      </div>
+    </div>
+    <div class="cat-grid fade-up" style="transition-delay:0.1s;">
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Notebooks</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Pencils</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Pens</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Drawing Tools</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Markers</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Office Items</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Files &amp; Folders</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Correction Tools</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Stationary Boxes</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">School Bags</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Water Bottles</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Sticky Notes</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Calculators</div><div class="cat-q">100+ items</div></div>
+      <div class="cat-card"><span class="cat-em"></span><div class="cat-n">Color Boxes</div><div class="cat-q">100+ items</div></div>
+
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="sec" id="features">
+  <div class="wrap">
+    <div class="row mb-5">
+      <div class="col-12 text-center fade-up">
+        <span class="sec-eyebrow">Why choose us</span>
+        <h2 class="sec-title">Quality You Can Rely On</h2>
+      </div>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card fade-up" style="transition-delay:0s"><div class="feat-ico"></div><div class="feat-title">Fast Delivery</div><div class="feat-desc">Same-day dispatch in Karachi, 3-day nationwide delivery — fully tracked at every step.</div></div>
+      <div class="feat-card fade-up" style="transition-delay:0.07s"><div class="feat-ico"></div><div class="feat-title">Genuine Products</div><div class="feat-desc">Every item sourced directly from trusted brands. No imitations, ever.</div></div>
+      <div class="feat-card fade-up" style="transition-delay:0.14s"><div class="feat-ico"></div><div class="feat-title">Best Prices</div><div class="feat-desc">Competitive pricing with regular deals, seasonal sales, and bulk-order discounts.</div></div>
+      <div class="feat-card fade-up" style="transition-delay:0.28s"><div class="feat-ico"></div><div class="feat-title">Easy Returns</div><div class="feat-desc">7-day hassle-free returns. Not happy with something? We'll sort it out.</div></div>
+      <div class="feat-card fade-up" style="transition-delay:0.35s"><div class="feat-ico"></div><div class="feat-title">24/7 Support</div><div class="feat-desc">Real human support via WhatsApp and call — always here when you need us.</div></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec sec-alt">
+  <div class="wrap">
+    <div class="row mb-5">
+      <div class="col-12 text-center fade-up">
+        <span class="sec-eyebrow">Customer Stories</span>
+        <h2 class="sec-title">What People Are Saying</h2>
+      </div>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card fade-up" style="transition-delay:0s">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"The journal quality is genuinely impressive — no ink bleed at all. Delivery was faster than expected too. I've already placed my second order."</p>
+        <div class="testi-author"><div class="t-avatar">AK</div><div><div class="t-name">Ayesha Khan</div><div class="t-role">Student, Karachi University</div></div></div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:0.1s">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Hands down to the best online stationery shop in Pakistan. The Faber-Castell set was top quality, and the price was way better than what I'd find locally."</p>
+        <div class="testi-author"><div class="t-avatar">IR</div><div><div class="t-name">Ibrar Raza</div><div class="t-role">News paper Editor, Lahore</div></div></div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:0.2s">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Ordered bulk sticky notes and folders for our office. Everything arrived perfectly packed. The WhatsApp support team was extremely responsive too."</p>
+        <div class="testi-author"><div class="t-avatar">FM</div><div><div class="t-name">Farhan Malik</div><div class="t-role">Office Manager, Karachi</div></div></div>
+      </div>
+      <div class="testi-card fade-up" style="transition-delay:0.2s">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">" I've ordered whole stationary set. The packing was beyond my imagination. The delivery was very fast; recieved within 2 days. Each an every product was of top quality"</p>
+        <div class="testi-author"><div class="t-avatar">SH</div><div><div class="t-name">Syed Hassan</div><div class="t-role">Student, Islamabad</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="cta-band">
+  <div class="wrap">
+    <h2 class="cta-h fade-up">Ready to Stock Up?</h2>
+    <p class="cta-p fade-up" style="transition-delay:0.1s;">Hundreds of genuine stationery items at the best prices — delivered across Pakistan.</p>
+    <a href="Store.html" class="btn-dark-solid fade-up" style="transition-delay:0.2s;">Shop the Full Range →</a>
+  </div>
+</div>
+
+
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="news-card fade-up">
+      <span class="sec-eyebrow">Stay in the loop</span>
+      <h2 class="sec-title" style="margin:0 auto;">Get Deals in Your Inbox</h2>
+      <p style="color:var(--text2);font-size:0.9rem;margin-top:0.75rem;">Join 8,000+ subscribers and be the first to know about sales and new arrivals.</p>
+      <div class="news-row" id="subscribeRow">
+        <input class="news-input" type="email" placeholder="your@email.com" id="subEmail"/>
+        <button class="news-sub" id="subBtn">Subscribe →</button>
+      </div>
+      <p id="subMsg" style="font-size:0.85rem;color:#22c55e;margin-top:1rem;display:none;font-weight:500;"> You're subscribed! Welcome to the loop.</p>
+      <p style="font-size:0.7rem;color:var(--text3);margin-top:1rem;">No spam, ever. Unsubscribe anytime.</p>
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="row gy-4">
+      <div class="col-lg-4">
+        <div class="footer-brand-name">Universal Stationary</div>
+        <p class="footer-about">Pakistan's trusted destination for premium stationery — serving students, artists, and professionals since 2015.</p>
+      </div>
+    
+      <div class="col-6 col-md-2">
+        <div class="footer-heading">Shop</div>
+        <ul class="footer-list">
+          <li><a href="#">Notebooks</a></li>
+          <li><a href="#">Pens &amp; Pencils</a></li>
+          <li><a href="#">Art Supplies</a></li>
+          <li><a href="#">Office Items</a></li>
+          <li><a href="#">Gift Bundles</a></li>
+        </ul>
+      </div>
+    
+      <div class="col-6 col-md-2">
+        <div class="footer-heading">Help</div>
+        <ul class="footer-list">
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Returns Policy</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">Bulk Orders</a></li>
+        </ul>
+      </div>
+    
+      <div class="col-md-4">
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-list">
+          <li><a href="#">Saddar, Karachi, Pakistan</a></li>
+          <li><a href="#">+92 300 1234567</a></li>
+          <li><a href="#">hello@universalstationary.pk</a></li>
+          <li><a href="#">Mon-Sat, 9am-8pm PKT</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <div class="footer-copy">© 2026 Universal Stationary. All rights reserved.</div>
+      <div class="footer-soc">
+        <a class="fsoc" href="#">fb</a>
+        <a class="fsoc" href="#">ig</a>
+        <a class="fsoc" href="#">wa</a>
+        <a class="fsoc" href="#">yt</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="Home.js"></script>
+</body>
+</html>

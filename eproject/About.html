@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>About Us | Universal Stationary</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link rel="stylesheet" href="About.css">
+</head>
+<body>
+
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="brand-link" href="Home.html">
+      <div class="brand-icon">
+        <svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="42" height="42" rx="11" fill="var(--accent)"/>
+          <rect x="17.5" y="5" width="7" height="22" rx="3.5" fill="#000" opacity="0.88"/>
+          <polygon points="17.5,27 24.5,27 21,35" fill="#000" opacity="0.75"/>
+          <polygon points="19.5,27 22.5,27 21,31" fill="var(--accent)"/>
+          <rect x="17.5" y="5" width="7" height="5.5" rx="3.5" fill="#ff5c5c"/>
+          <rect x="17.5" y="9.5" width="7" height="2.5" fill="#000" opacity="0.3"/>
+          <line x1="19.5" y1="8" x2="19.5" y2="24" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-linecap="round"/>
+          <g opacity="0.5">
+            <line x1="33" y1="8" x2="33" y2="13" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+            <line x1="30.5" y1="10.5" x2="35.5" y2="10.5" stroke="#000" stroke-width="1.3" stroke-linecap="round"/>
+          </g>
+          <text x="5" y="38" font-family="Georgia,serif" font-size="8.5" font-weight="900" fill="#000" opacity="0.45">US</text>
+        </svg>
+      </div>
+      <div class="brand-words">
+        <span class="brand-main">Universal</span>
+        <span class="brand-sub">Stationary</span>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="Store.html">Store</a></li>
+      <li><a href="Gallery.html">Gallery</a></li>
+      <li><a href="AboutUs.html" class="active">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+
+    <div class="nav-controls">
+      <div class="theme-toggle-wrap">
+        <span class="theme-icon"></span>
+        <label class="toggle-switch" title="Switch theme">
+          <input type="checkbox" id="themeCheck" onchange="applyTheme(this.checked)"/>
+          <span class="toggle-track"></span>
+          <span class="toggle-knob"></span>
+        </label>
+        <span class="theme-icon"></span>
+      </div>
+      <a href="Store.html" class="nav-cta d-none d-sm-inline-block">Shop Now</a>
+      <button class="menu-trigger" id="menuTrigger" onclick="toggleDrawer()" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+
+<div class="drawer-overlay" id="drawerOverlay" onclick="toggleDrawer()"></div>
+<div class="drawer" id="siteDrawer">
+  <div class="drawer-head">
+    <span class="drawer-logo">Universal Stationary</span>
+    <button class="drawer-close" onclick="toggleDrawer()">✕</button>
+  </div>
+  <div class="drawer-nav">
+    <a class="drawer-nav-item" href="Home.html" onclick="toggleDrawer()"><span class="d-icon"></span> Home</a>
+    <a class="drawer-nav-item" href="Store.html" onclick="toggleDrawer()"><span class="d-icon"></span> Store</a>
+    <a class="drawer-nav-item" href="Gallery.html" onclick="toggleDrawer()"><span class="d-icon"></span> Gallery</a>
+    <a class="drawer-nav-item" href="AboutUs.html" onclick="toggleDrawer()"><span class="d-icon"></span> About Us</a>
+    <a class="drawer-nav-item" href="contact.html" onclick="toggleDrawer()"><span class="d-icon"></span> Contact</a>
+    <div class="drawer-divider"></div>
+  </div>
+  <div class="drawer-footer">
+    <a href="Store.html" class="drawer-cta" onclick="toggleDrawer()">Shop Now →</a>
+    </div>
+</div>
+
+
+<section class="hero" id="about-hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow-blob blob1"></div>
+  <div class="hero-glow-blob blob2"></div>
+  
+  <div class="wrap w-100">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6 fade-up">
+        <span class="sec-eyebrow">Who We Are</span>
+        <h1 class="hero-h1">More <strong>Than</strong> Just <strong>Pens</strong> & <strong>Paper</strong>.</h1>
+        <p class="hero-para">
+          We are Universal Stationary. Born in the busy streets of Saddar, Karachi, with a simple mission: to equip every student, artist, and professional with tools that don't just work, but inspire.
+        </p>
+        <a href="#our-story" class="btn-accent">Read Our Story</a>
+      </div>
+      <div class="col-lg-6 fade-up" style="transition-delay:0.18s;">
+        <div class="story-card">
+          <div class="story-year">2015</div>
+          <div class="story-text">
+            <h3 style="font-family: 'Playfair Display'; color:var(--text); margin-bottom:1rem;"><strong>The Beginning</strong></h3>
+            <p style="color:var(--text2); line-height:1.7;">
+              It started with a small shop and a big promise: <strong>"No fakes, just quality."</strong> While the market was flooded with counterfeit stationery, we took the harder road. We sourced directly. We built trust. One student at a time.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="stats-strip">
+  <div class="wrap">
+    <div class="row">
+      <div class="col-6 col-md-3 fade-up">
+        <div class="stat-box">
+          <span class="stat-num">8+</span>
+          <span class="stat-lbl">Years of Trust</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 fade-up" style="transition-delay:0.1s;">
+        <div class="stat-box">
+          <span class="stat-num">20k+</span>
+          <span class="stat-lbl">Happy Customers</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 fade-up" style="transition-delay:0.2s;">
+        <div class="stat-box">
+          <span class="stat-num">100%</span>
+          <span class="stat-lbl">Authentic</span>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 fade-up" style="transition-delay:0.3s;">
+        <div class="stat-box">
+          <span class="stat-num">24/7</span>
+          <span class="stat-lbl">Support</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<section class="sec sec-alt" id="our-story">
+  <div class="wrap">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-8 text-center fade-up">
+        <span class="sec-eyebrow">Our Journey</span>
+        <h2 class="sec-title">From A Shop to A Brand</h2>
+        <p class="mt-3" style="color:black; max-width:600px; margin-left:auto; margin-right:auto;">
+          We didn't just grow; we evolved with the needs of Pakistan's youth.
+        </p>
+      </div>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-8 fade-up">
+        <div style="position:relative; padding-left: 20px;">
+          <div class="timeline-line"></div>
+          
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <h4>2015: The Foundation</h4>
+              <p>Opened our first physical outlet in Saddar. Focused strictly on importing original brands like Faber-Castell and Staedtler.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <h4>2018: Going Digital</h4>
+              <p>Launched our first online store. Started delivering to universities across Karachi, realizing students needed convenience more than anything.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <h4>2021: Nationwide Reach</h4>
+              <p>Expanded logistics to cover Lahore, Islamabad, and rural Pakistan. Introduced bulk ordering for schools and offices.</p>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <h4>2015: The Universal Standard</h4>
+              <p>Became Pakistan's #1 rated online stationery store. We aren't just selling products; we are curating experiences for creators.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec" id="benefits">
+  <div class="wrap">
+    <div class="row mb-5">
+      <div class="col-12 text-center fade-up">
+        <span class="sec-eyebrow">Why Choose Us</span>
+        <h2 class="sec-title">The Universal Promise</h2>
+      </div>
+    </div>
+    
+    <div class="val-grid">
+
+      <div class="val-card fade-up">
+        <div class="val-icon"></div>
+        <h3 class="val-title">100% Authenticity</h3>
+        <p class="val-desc">The stationery market in Pakistan is full of fakes. We guarantee every pen, every notebook, and every eraser is 100% original or your money back.</p>
+      </div>
+
+      <div class="val-card fade-up" style="transition-delay:0.1s;">
+        <div class="val-icon"></div>
+        <h3 class="val-title">Speedy Delivery</h3>
+        <p class="val-desc">We know exam stress is real. That's why we offer Same-Day delivery in Karachi and express shipping nationwide to ensure you never run out of ink.</p>
+      </div>
+
+      <div class="val-card fade-up" style="transition-delay:0.2s;">
+        <div class="val-icon"></div>
+        <h3 class="val-title">Guaranted Quality</h3>
+        <p class="val-desc">We don't stock cheap junk that breaks in a day. Our team personally tests products before they hit the shelves to ensure durability and performance.</p>
+      </div>
+
+      <div class="val-card fade-up" style="transition-delay:0.3s;">
+        <div class="val-icon"></div>
+        <h3 class="val-title">24/7 Real Support</h3>
+        <p class="val-desc">Questions about paper weight or ink type? Chat with our real staff (not bots) on WhatsApp. We are stationery nerds who love to help.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="cta-band" style="background:var(--accent); padding: 4rem 0; text-align: center; position: relative; overflow: hidden;">
+  <div class="wrap position-relative z-1">
+    <h2 style="font-family:'Playfair Display'; font-weight:900; color:#000; font-size:2.5rem;">Ready to create something amazing?</h2>
+    <p style="color:#000; opacity:0.7; max-width:600px; margin:1rem auto 2rem;">Join thousands of students and professionals who trust Universal Stationary for their daily needs.</p>
+    <a href="Store.html" style="background:#000; color:var(--accent); padding:1rem 2.5rem; border-radius:30px; text-decoration:none; font-weight:700; display:inline-block; transition:transform 0.2s;">Shop Now</a>
+  </div>
+</div>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="row gy-4">
+      <div class="col-lg-4">
+        <div class="footer-brand-name">Universal Stationary</div>
+        <p class="footer-about">Pakistan's trusted destination for premium stationery — serving students, artists, and professionals since 2015.</p>
+      </div>
+    
+      <div class="col-6 col-md-2">
+        <div class="footer-heading">Shop</div>
+        <ul class="footer-list">
+          <li><a href="#">Notebooks</a></li>
+          <li><a href="#">Pens &amp; Pencils</a></li>
+          <li><a href="#">Art Supplies</a></li>
+          <li><a href="#">Office Items</a></li>
+        </ul>
+      </div>
+    
+      <div class="col-6 col-md-2">
+        <div class="footer-heading">Help</div>
+        <ul class="footer-list">
+          <li><a href="#">FAQs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    
+      <div class="col-md-4">
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-list">
+          <li><a href="#"> Saddar, Karachi, Pakistan</a></li>
+          <li><a href="#"> +92 3092541913</a></li>
+          <li><a href="#"> hello@universalstationary.pk</a></li>
+          <li><a href="#"> Mon-Sat, 9am-8pm PKT</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <div class="footer-copy">© 2026 Universal Stationary. All rights reserved.</div>
+      <div class="footer-soc">
+        <a class="fsoc" href="#">fb</a>
+        <a class="fsoc" href="#">ig</a>
+        <a class="fsoc" href="#">wa</a>
+        <a class="fsoc" href="#">yt</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="About.js"></script>
+
+</body>
+</html>
